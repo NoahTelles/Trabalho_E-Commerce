@@ -1,0 +1,14 @@
+body{
+    background-color: #fff8dc;
+}
+
+h2{
+    color: #8b0000;
+    text-align: center;
+}
+
+#total{
+    font-weight: bold;
+    color: #000080;
+    text-align: right;
+}
